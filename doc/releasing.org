@@ -1,0 +1,17 @@
+#+TITLE: Releasing Guile-UUID
+#+AUTHOR: Ethan Blanton <elb@lostbits.net>
+#+startup: oddeven indent
+
+This document describes the release process for the Guile-UUID
+library.
+
+1. Check the changes since the previous release carefully to determine
+   the version number for this release, using semantic versioning rules.
+2. Update the version number in =guile.scm= and =uuid/version.scm= to the
+   new release version.
+3. Ensure that =ChangeLog.org= contains the relevant changes for the
+   release.
+4. Make the release commit (ideally the commit that changes version
+   numbers) using the ~git commit -S~ to sign the release.
+5. Create a release tag with ~git tag -s~ with the letter =v= followed by
+   the release version number.

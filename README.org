@@ -1,0 +1,57 @@
+#+TITLE: Guile-UUID
+#+author: Ethan Blanton <elb@lostbits.net>
+#+startup: oddeven indent
+
+Guile-UUID is a UUID generation and manipulation module for [[https://www.gnu.org/software/guile/][GNU Guile]].
+
+Guile-UUID implements [[https://www.rfc-editor.org/rfc/rfc9562][RFC 9562]] UUIDs, and can generate versions 1 and
+3–8 from that specification.  It provides parsing for UUIDs in
+standard hex-and-dash format of any variant and version, and can query
+the variant and version of UUIDs from the RFC.  Simple routines for
+converting between binary and hex-and-dash string UUIDs are included.
+
+* Example UUID generation
+
+The simplest possible UUID generation looks like this:
+
+#+begin_src scheme
+  (use-modules (uuid generate))
+
+  (generate-string-uuid)
+#+end_src
+
+This function will return a hex-and-dash string representation of a
+version 4 UUID (essentially 122 bits of random data plus six bits of
+metadata), looking something like this:
+
+#+begin_example
+$2 = "34f327a5-ece4-4a49-9fe8-0e774dfbfdab"
+#+end_example
+
+* Installation
+
+There is presently no installation mechanism in this repository.  You
+must copy the =uuid/= directory into your Guile load path.
+
+* Getting Guile-UUID
+
+Guile-UUID is hosted on [[https://codeberg.org/][Codeberg]] and can be fetched with:
+
+#+begin_src sh
+  git clone https://codeberg.org/elb/guile-uuid.git
+#+end_src
+
+* License
+
+    Guile-UUID is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.

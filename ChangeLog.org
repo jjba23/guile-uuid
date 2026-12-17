@@ -1,0 +1,24 @@
+#+TITLE: Guile-UUID ChangeLog
+#+startup: oddeven indent
+
+* 0.9.1
+#+PROPERTY: AUTHOR Ethan Blanton <eblanton@lostbits.net>
+
+[2026-05-10 Sun]
+
+- Include =guix.scm= in the source repository (Josep Bigorra)
+- Document the release process in =doc/releasing.org=
+- Fix =uuid<?= (which skipped by bytes, rather than 32-bit integers)
+- Fix detection of =+uuid-variant-msft+=
+
+* 0.9.0
+#+PROPERTY: AUTHOR Ethan Blanton <eblanton@lostbits.net>
+
+[2025-06-12 Sat]
+
+First numbered release version.  The version is less than 1.0 due to
+documentation shortcomings and a lack of a real build and install
+system.  Future releases will use semantic versioning.
+
+Thanks to Josep Bigorra for the prompting to give it a version
+number and tag it for release.
